@@ -12,7 +12,11 @@
 
 ## Demo
 
+<div align="center">
+
 https://github.com/user-attachments/assets/7bdbaf5a-3178-4e2d-b5c5-3286fd1db858
+
+</div>
 
 ## Funciones
 
